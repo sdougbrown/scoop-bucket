@@ -1,0 +1,22 @@
+{
+    "version": "0.41.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sdougbrown/poo/releases/download/v0.41.0/poo_windows_amd64.zip",
+            "bin": [
+                "poo.exe"
+            ],
+            "hash": "cab2215c9d650f532e6e4a27a32016f556048e2639431ae50459df4d4ed9c070"
+        },
+        "arm64": {
+            "url": "https://github.com/sdougbrown/poo/releases/download/v0.41.0/poo_windows_arm64.zip",
+            "bin": [
+                "poo.exe"
+            ],
+            "hash": "51e595ce09ee2ef862bc0155d721f69c4587c48b6595e95af860878bc405747b"
+        }
+    },
+    "homepage": "https://gopoo.dev",
+    "license": "Apache-2.0",
+    "description": "Modular Go agent harness — headless CLI and embeddable library"
+}
