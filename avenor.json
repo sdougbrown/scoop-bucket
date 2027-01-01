@@ -1,0 +1,22 @@
+{
+    "version": "0.63.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sdougbrown/avenor/releases/download/v0.63.0/avenor_windows_amd64.zip",
+            "bin": [
+                "avenor.exe"
+            ],
+            "hash": "e28211e94ff44e40ec3337f03cd9934048dfb262002a2836944248592d424a3f"
+        },
+        "arm64": {
+            "url": "https://github.com/sdougbrown/avenor/releases/download/v0.63.0/avenor_windows_arm64.zip",
+            "bin": [
+                "avenor.exe"
+            ],
+            "hash": "4a7442143202fd0d6da2c6ff9bf9ffe4c22ad24d0e671573ebad112cbc7cc792"
+        }
+    },
+    "homepage": "https://avenor.douggo.com",
+    "license": "MIT",
+    "description": "Multi-agent supervisor and workflow orchestrator"
+}
